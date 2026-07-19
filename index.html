@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rudra B. Chavan — Digital Portfolio</title>
+  <meta name="description" content="Digital portfolio of Rudra B. Chavan, Civil Engineering student at MITAOE, Pune." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header">
+    <div class="wrap">
+      <a href="#top" class="brand">RUDRA <strong>CHAVAN</strong></a>
+
+      <!-- These links jump to the matching id="..." sections lower on this same page -->
+      <nav class="main-nav" aria-label="Primary">
+        <ul>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ============ HOME HERO ============ -->
+  <section class="home-hero" id="top">
+    <div class="wrap home-hero__grid">
+      <div>
+        <p class="eyebrow">DIGITAL PORTFOLIO</p>
+        <h1>Building things, on paper and on site.</h1>
+        <p class="home-hero__lede">
+          I'm Rudra B. Chavan, a Civil Engineering student at MIT Academy
+          of Engineering, Pune. This portfolio collects the projects,
+          skills, and plans behind that work.
+        </p>
+        <div class="btn-row">
+          <a class="btn btn--solid" href="#projects">View Projects</a>
+          <a class="btn btn--ghost" href="#contact">Get in Touch</a>
+        </div>
+      </div>
+
+      <div class="home-hero__frame">
+        <img src="Rudra.JPG" alt="Portrait of Rudra B. Chavan" />
+        <span class="home-hero__frame-tag">FIG. 01 — RUDRA B. CHAVAN</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ QUICK HIGHLIGHTS ============ -->
+  <section class="section section--alt">
+    <div class="wrap">
+      <h2><span class="section__num">01</span> Quick Highlights</h2>
+      <p class="section__intro">A fast snapshot of where I stand right now.</p>
+      <div class="highlights">
+        <div class="highlight-card">
+          <h3>B.Tech Civil Engineering</h3>
+          <p>2nd year, MIT Academy of Engineering (MITAOE), Pune — 2024 to present.</p>
+        </div>
+        <div class="highlight-card">
+          <h3>Core Skills</h3>
+          <p>AutoCAD, BOQ &amp; quantity estimation, site engineering, surveying fundamentals.</p>
+        </div>
+        <div class="highlight-card">
+          <h3>Looking For</h3>
+          <p>An internship in construction, estimation, or site supervision.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PROJECTS ============ -->
+  <section class="section" id="projects">
+    <div class="wrap">
+      <h2><span class="section__num">02</span> Projects</h2>
+      <p class="section__intro">Two recent pieces of work applying civil engineering fundamentals.</p>
+
+      <!-- Only 2 projects on purpose, to keep the page short and focused -->
+      <div class="project-grid">
+
+        <!-- Project 1: has a real image + downloadable PDF -->
+        <article class="project-card">
+          <div class="project-card__media">
+            <img src="Project1.png" alt="Row House brochure cover, designed in Revit" />
+          </div>
+          <div class="project-card__body">
+            <span class="project-card__tag">BIM / REVIT</span>
+            <h3>Row House — Design Brochure</h3>
+            <p>
+              A design brochure for a row house created in Revit, covering
+              the layout, elevations, and 3D views prepared for client
+              presentation.
+            </p>
+            <a class="project-card__link" href="Project1.pdf" download>Download brochure (PDF) ↓</a>
+          </div>
+        </article>
+
+        <!-- Project 2: real render + downloadable PDF, same layout pattern as Project 1 -->
+        <article class="project-card">
+          <div class="project-card__media">
+            <img src="Project2.png" alt="Aristo Villas entrance courtyard render with signage and water feature" />
+          </div>
+          <div class="project-card__body">
+            <span class="project-card__tag">RESIDENTIAL / SITE BROCHURE</span>
+            <h3>Aristo Villas — Project Brochure</h3>
+            <p>
+              A residential brochure reviewed and studied for Aristo Villas,
+              a gated community of 17 four-BHK villas in Bhayli, Vadodara,
+              developed by the Aristo Group. Covers site layout, elevations,
+              and value-added amenities such as RCC internal roads, boundary
+              tree plantation, and a secured entrance gate.
+            </p>
+            <a class="project-card__link" href="Project2.pdf" download>Download brochure (PDF) ↓</a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section class="section section--alt" id="about">
+    <div class="wrap about-grid">
+      <div>
+        <h2><span class="section__num">03</span> About</h2>
+        <p>
+          I'm Rudra Bhika Chavan, currently in my second year of B.Tech
+          Civil Engineering at MIT Academy of Engineering (MITAOE), Pune.
+          I'm based in Pune, Maharashtra, and fluent in English, Hindi,
+          and Marathi.
+        </p>
+        <p>
+          I'm a quick learner who enjoys turning ambiguous problems into
+          concrete, buildable plans — whether that's a floor plan, a cost
+          sheet, or a career roadmap.
+        </p>
+      </div>
+
+      <div>
+        <h3 style="margin-bottom:0.75rem;">Skills</h3>
+        <div class="skill-list">
+          <span class="chip">AutoCAD (2D Drafting)</span>
+          <span class="chip">Building Construction</span>
+          <span class="chip">Quantity Estimation / BOQ</span>
+          <span class="chip">Site Engineering</span>
+          <span class="chip">Surveying</span>
+          <span class="chip">MS Excel</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section class="section" id="contact">
+    <div class="wrap">
+      <h2><span class="section__num">04</span> Contact</h2>
+      <p class="section__intro">Open to internships, project collaborations, or just a conversation about civil engineering.</p>
+      <ul class="contact-info">
+        <li><span>Email</span><a href="mailto:rudrachavan1525@gmail.com">rudrachavan1525@gmail.com</a></li>
+        <li><span>Phone</span>+91 82639 96646</li>
+        <li><span>Location</span>Pune, Maharashtra, India</li>
+      </ul>
+      <a
+        class="btn btn--solid"
+        style="margin-top: 1.5rem;"
+        href="mailto:rudrachavan1525@gmail.com?subject=Portfolio%20Inquiry&body=Hi%20Rudra,">
+        Send an Email
+      </a>
+    </div>
+  </section>
+
+  <!-- ============ SITE FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="wrap">
+      <div><span>OWNER</span>Rudra B. Chavan</div>
+      <div><span>PORTFOLIO</span>Digital Portfolio v2.0</div>
+      <div><span>LOCATION</span>Pune, Maharashtra</div>
+      <div><span>CONTACT</span>rudrachavan1525@gmail.com</div>
+    </div>
+  </footer>
+
+</body>
+</html>
