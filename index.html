@@ -157,22 +157,67 @@
 
   <!-- ============ CONTACT ============ -->
   <section class="section" id="contact">
-    <div class="wrap">
-      <h2><span class="section__num">04</span> Contact</h2>
-      <p class="section__intro">Open to internships, project collaborations, or just a conversation about civil engineering.</p>
-      <ul class="contact-info">
-        <li><span>Email</span><a href="mailto:rudrachavan1525@gmail.com">rudrachavan1525@gmail.com</a></li>
-        <li><span>Phone</span>+91 82639 96646</li>
-        <li><span>Location</span>Pune, Maharashtra, India</li>
-      </ul>
-      <a
-        class="btn btn--solid"
-        style="margin-top: 1.5rem;"
-        href="mailto:rudrachavan1525@gmail.com?subject=Portfolio%20Inquiry&body=Hi%20Rudra,">
-        Send an Email
-      </a>
+    <div class="wrap contact-grid">
+
+      <div class="contact-info-col">
+        <h2><span class="section__num">04</span> Contact</h2>
+        <p class="section__intro">Open to internships, project collaborations, or just a conversation about civil engineering.</p>
+        <ul class="contact-info">
+          <li><span>Email</span><a href="mailto:rudrachavan1525@gmail.com">rudrachavan1525@gmail.com</a></li>
+          <li><span>Phone</span>+91 82639 96646</li>
+          <li><span>Location</span>Pune, Maharashtra, India</li>
+        </ul>
+      </div>
+
+      <!--
+        This form submits directly to FormSubmit.co, a free form-backend
+        service — no server code needed. The FIRST time anyone submits it,
+        FormSubmit sends a one-time "activate your form" email to the
+        address below; click the confirmation link in that email once,
+        and every submission after that lands straight in the inbox.
+      -->
+      <div class="contact-form-col">
+        <form
+          class="contact-form"
+          action="https://formsubmit.co/202401030059@mitaoe.ac.in"
+          method="POST"
+        >
+          <!-- FormSubmit configuration fields (not shown to the visitor) -->
+          <input type="hidden" name="_subject" value="New portfolio inquiry" />
+          <input type="hidden" name="_template" value="table" />
+          <input type="hidden" name="_captcha" value="false" />
+          <!-- After submitting, send the visitor back to the contact section with a thank-you flag -->
+          <input type="hidden" name="_next" value="index.html?sent=true#contact" />
+          <!-- Honeypot field to cut down on spam bots -->
+          <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" />
+
+          <div class="form-field">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Your full name" required />
+          </div>
+
+          <div class="form-field">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" required />
+          </div>
+
+          <div class="form-field">
+            <label for="project">Tell me about your project</label>
+            <textarea id="project" name="project" rows="3" placeholder="What are you working on?"></textarea>
+          </div>
+
+          <div class="form-field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="4" placeholder="Write your message here..." required></textarea>
+          </div>
+
+          <button type="submit" class="btn btn--solid">Send Message</button>
+        </form>
+      </div>
+
     </div>
   </section>
+  
 
   <!-- ============ SITE FOOTER ============ -->
   <footer class="site-footer">
