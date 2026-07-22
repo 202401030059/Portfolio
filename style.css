@@ -212,6 +212,54 @@ h1, h2, h3 { font-family: var(--font-display); color: var(--blueprint); }
   background: var(--paper);
 }
 
+/* ---------- RESUME ---------- */
+.resume-grid {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  gap: 2.5rem;
+  align-items: start;
+}
+.resume-facts { margin: 1.25rem 0 1.5rem; }
+.resume-facts li {
+  margin-bottom: 0.9rem;
+  font-size: 0.95rem;
+  padding-left: 1rem;
+  border-left: 2px solid var(--accent);
+}
+.resume-facts span {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  color: var(--muted);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  margin-bottom: 2px;
+}
+.resume-card {
+  border: 1px solid var(--blueprint-line);
+  background: var(--paper);
+  padding: 1.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  align-items: flex-start;
+}
+.resume-card__icon {
+  color: var(--blueprint);
+  border: 1px solid var(--blueprint);
+  padding: 0.6rem;
+  margin-bottom: 0.25rem;
+}
+.resume-card h3 {
+  font-size: 0.95rem;
+  word-break: break-word;
+}
+.resume-card p { color: var(--muted); font-size: 0.88rem; }
+
+@media (max-width: 860px) {
+  .resume-grid { grid-template-columns: 1fr; }
+}
+
 /* ---------- CONTACT ---------- */
 .contact-grid {
   display: grid;
